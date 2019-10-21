@@ -2,6 +2,7 @@
 For the implementation of new functions or improvements, we use the project overview of Github.
 
 The following project boards are used for the division of the different task areas:
+
 **UI improvements**
 The UI board focuses on visual adjustments. This includes, among other things, the appearance using text or spacing.
 
